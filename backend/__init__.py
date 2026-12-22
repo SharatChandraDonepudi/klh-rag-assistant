@@ -1,0 +1,1 @@
+"""Backend package for the KLH Academic Rules RAG Assistant."""
